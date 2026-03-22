@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+duckdb
+httpx
+python-multipart
+pydantic
+google-generativeai
+python-dotenv
+cachetools
+requests
+psutil
